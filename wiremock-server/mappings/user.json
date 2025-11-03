@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/users"
+  },
+  "response": {
+    "status": 500,
+    "fixedDelayMilliseconds": 1000,
+    "jsonBody": {
+            "name": "João",
+            "age": 21
+    },
+     "headers": { "Content-Type": "application/json" }
+  }
+}
